@@ -176,3 +176,6 @@ Claude outputs/
 
 # Claude Code project state.
 .claude/
+# ais_install_ops 2.4.0 — operator command links (KRR_458). A comment cannot follow a pattern on its line: the first version of this rule did, and matched nothing.
+bin/
+
