@@ -92,7 +92,7 @@ HOWTO covers how the score is computed and how the field measures the same thing
 
 **Scale**
 
-- **Codebase** — ~36,300 lines of code *(snapshot as of 2026-07-20; regenerate with `urc_xray_repo`)*
+- **Codebase** — ~36,300 lines of code *(snapshot as of 2026-07-20)*
 - **SEC 10-K corpus** — 100+ filings · 21 firms · 901 MB of source filings · 100K+ chunks
 - **ESEF corpus** — European bank annual reports, multilingual, retrieved by LEI
 - **Demo corpus** — 9 original documents spanning 2003–2026

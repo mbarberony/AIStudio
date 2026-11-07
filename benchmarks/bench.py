@@ -335,7 +335,7 @@
 #   unchanged; its FileNotFoundError → brew install pandoc hint unchanged. temp-file cleanup now
 #   in a finally so it runs on both success and failure.
 # Changelog: 2.9.4 — A18 (operator-workflow leaks in civilian output). (1) Report footer printed
-#   "Upload zip and say 'audit that report' for qualitative review" — a urCrew/Claude-session
+#   "Upload zip and say 'audit that report' for qualitative review" — a Claude-session
 #   instruction meaningless to a public user; replaced with a real hint (open the .md report).
 #   (2) --scope --help string named _scope_common_ops (a gitignored operator file); dropped the
 #   operator-file name, kept the resolved-path explanation. Same reverse-leak class as A1/A2.
@@ -423,7 +423,7 @@
 #             questions during load_questions() — q.get("entity_filter") always
 #             returned None. Added entity_filter to the question dict.
 # Changelog: 1.9.7 — auto-copy .md report to ~/Downloads/ at end of run
-#             so urc_deploy --last picks it up immediately.
+#             so the operator tooling picks it up immediately.
 # Changelog: 1.9.6 — fix evaluate() over-aggressive no_info_signal:
 #             only penalize no_info when citation_count == 0. When model has
 #             citations it is answering substantively — hedging about missing
@@ -511,7 +511,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import _mem_ballast  # noqa: E402
 import _scope_common as _scope  # noqa: E402
 
-# Version — single source of truth for urc_deploy and runtime display.
+# Version — single source of truth for the operator tooling and runtime display.
 # Must be within first 8KB (extract_version limit). No # Version: comment.
 # Changelog: 2.7.3 — Naming STD §2 conformance: timestamp moved to the END of base_name,
 #            after all descriptors (was mid-string). New: benchmark_{corpus}_{model}{suffix}_{ts}.
